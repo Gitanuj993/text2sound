@@ -18,15 +18,35 @@ This module demonstrates how to convert plain text into speech using the `gTTS` 
 - `gTTS` library
 - An active internet connection (gTTS uses Google's online TTS API)
 
-## Installation
-Install the required library using pip:
+## Quick Installation 
 
+Clone the repository 
 ```bash
-pip install gTTS
+git clone git@github.com:Gitanuj993/text2sound.git
+
+cd text2sound
 ```
 
 
+Install the required library using pip:
 
+```bash
+pip install -r requirements.txt
+```
+Run the script using:
+
+```bash
+python main.py
+```
+
+## File Structure 
+```txt
+text2sound/
+├── src/
+│   └── main.py
+├── requirements.txt
+└── README.md
+```
 ## How It Works
 1. **Import the library** “ `gTTS` is imported to access the text-to-speech functionality.
 2. **Get text input**“ The script prompts the user to type the message they want converted to speech.
